@@ -16,6 +16,7 @@
 | 改 Manager、Binder、注入与模块交付 | [Device MAP](../device/MAP.md) · [Injector MAP](../injector/MAP.md) | [能力契约](capability-platform/CONTRACT.md)；Manager 与 Daemon 成对核验 |
 | 改 `adh` CLI / stdio MCP 网关与桌面组件打包 | [CLI README](../cli/README.md) · [CLI AGENTS](../cli/AGENTS.md) | `cli/src/adh/`、`cli/scripts/build_component.py`；`pytest` in `cli/` |
 | 选测试、打包发布、交接、更新文档 | [开发与文档维护](implementation/DEVELOPMENT.md) | [工具 MAP](../tools/MAP.md) · [v3.8.0 发布说明](RELEASE_3.8.0.md) |
+| 推进上游 PR 反馈的聚焦贡献 | [上游贡献开放项](UPSTREAM_OPEN_ITEMS.md) | 上游 PR #28 / #29 评论；定向测试与文档索引 |
 
 精确的**专题 → 文件 → 字面符号 → 测试**关系在 [机器可校验索引](implementation/index.json)。
 它只定位入口，不扫描依赖、数据、构建目录。找不到任务入口时，先补一个小条目，再定向查代码。

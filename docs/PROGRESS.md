@@ -1,5 +1,10 @@
 # PROGRESS — 跨会话进度看板
 
+## 2026-12-30 — 上游贡献开放项路线图（本地跟踪；已开 PR #32 / #33）
+
+- 新增 [上游贡献开放项路线图](UPSTREAM_OPEN_ITEMS.md)：汇总 PR #28 / #29 维护者明确欢迎的聚焦贡献；记录已开的 MCP 失败分类 PR #33 与过时技术文档清理 PR #32，以及 9 项待做开放项（含当前 main 现状、建议范围、验证方式与不引入的拒绝项）。
+- 登记文档索引与 [docs/INDEX.md](INDEX.md) 入口；`node tools/check_docs_index.mjs` PASS（15 entries / 22 docs / 134 links）、`node --test tools/test_docs_index.mjs` 19/19 PASS。本提交只跟踪贡献路线，不包含 PR 分支的代码改动。
+
 ## 2026-12-30 — `v3.8.0`（`versionCode 56`）/ CLI `0.11.0` OLLVM & VMP 18 项深度审计修复、真机 `aa165071` 全链路验收与发版
 
 - **全栈 18 项审计修复闭环（`ADH-01`–`ADH-18`，依赖 `decrypthub-vmp-core >= 0.2.0`）**：
